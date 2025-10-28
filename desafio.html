@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión: Desafío Criogénico</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">HUARMIS</a>
+        <nav>
+            <a href="laboratorio.html">LABORATORIO</a>
+            <a href="desafio.html">DESAFÍO</a>
+            <a href="calculadora.html">CALCULADORA</a>
+        </nav>
+        <div class="xp-bar-container">
+            <div class="xp-bar-progress" style="width: 65%;"></div>
+        </div>
+    </header>
+
+    <main class="mission-container">
+        <h1>Misión 2: El Desafío de Ingeniería Criogénica</h1>
+        <div class="split-screen">
+            <div class="panel" id="inventory-panel">
+                <h2>Inventario de Partes</h2>
+                <div class="inventory-item" draggable="true" data-part="tanque">Tanque Base</div>
+                <div class="inventory-item" draggable="true" data-part="aislamiento">Aislamiento de Vacío</div>
+                <div class="inventory-item" draggable="true" data-part="mli">Capas de MLI</div>
+                <div class="inventory-item" draggable="true" data-part="espuma">Espuma Criogénica</div>
+            </div>
+            <div class="panel" id="assembly-panel">
+                <h2>Ensamblaje del Tanque</h2>
+                <div id="drop-zone">Arrastra y suelta las capas aquí en el orden correcto</div>
+                <div id="boil-off-meter" class="tech-font">-253°C</div>
+            </div>
+        </div>
+    </main>
+
+    <div id="badge-popup" class="badge-popup">
+        <div class="badge-popup-icon">🏆</div>
+        <div class="badge-popup-text">
+            <strong>¡INSIGNIA DESBLOQUEADA!</strong>
+            <p id="badge-name">Nombre de la Insignia</p>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/desafio.js"></script>
+</body>
+</html>

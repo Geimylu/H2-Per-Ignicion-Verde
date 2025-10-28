@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión: Laboratorio Virtual</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">HUARMIS</a>
+        <nav>
+            <a href="laboratorio.html">LABORATORIO</a>
+            <a href="desafio.html">DESAFÍO</a>
+            <a href="calculadora.html">CALCULADORA</a>
+        </nav>
+        <div class="xp-bar-container">
+            <div class="xp-bar-progress" style="width: 35%;"></div>
+        </div>
+    </header>
+
+    <main class="mission-container">
+        <h1>Misión 1: El Laboratorio Virtual de Electrólisis</h1>
+        <div class="split-screen">
+            <div class="panel" id="controls-panel">
+                <h2>Controles de Simulación</h2>
+                <div class="slider-group">
+                    <label for="temperatura">Temperatura (°C)</label>
+                    <input type="range" id="temperatura" min="20" max="100" value="25">
+                </div>
+                <div class="slider-group">
+                    <label for="presion">Presión (bar)</label>
+                    <input type="range" id="presion" min="1" max="50" value="10">
+                </div>
+                <div class="slider-group">
+                    <label for="corriente">Corriente Eléctrica (A)</label>
+                    <input type="range" id="corriente" min="1" max="100" value="30">
+                </div>
+            </div>
+            <div class="panel" id="visualization-panel">
+                <h2>Visualización en Tiempo Real</h2>
+                <div id="electrolysis-render" class="render-placeholder">
+                    <p>Aquí iría el render 3D de la celda electrolítica.<br>Reaccionaría a los sliders de la izquierda.</p>
+                </div>
+                <div id="results-container" class="hidden">
+                    <h3>¡Combinación Óptima Encontrada!</h3>
+                    <p>Has producido H2V virtualmente.</p>
+                    <!-- Aquí se podría cargar un gráfico comparativo o el módulo AR -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="badge-popup" class="badge-popup">
+        <div class="badge-popup-icon">🏆</div>
+        <div class="badge-popup-text">
+            <strong>¡INSIGNIA DESBLOQUEADA!</strong>
+            <p id="badge-name">Nombre de la Insignia</p>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/laboratorio.js"></script>
+</body>
+</html>

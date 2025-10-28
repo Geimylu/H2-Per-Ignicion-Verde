@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión: Calculadora de Impacto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">HUARMIS</a>
+        <nav>
+            <a href="laboratorio.html">LABORATORIO</a>
+            <a href="desafio.html">DESAFÍO</a>
+            <a href="calculadora.html">CALCULADORA</a>
+        </nav>
+        <div class="xp-bar-container">
+            <div class="xp-bar-progress" style="width: 90%;"></div>
+        </div>
+    </header>
+
+    <main class="mission-container">
+        <h1>Misión 3: La Calculadora de Impacto Sostenible</h1>
+        <div class="panel">
+            <h2>Calcula el Impacto Anual</h2>
+            <div class="input-group">
+                <label for="lanzamientos">Número de lanzamientos al año:</label>
+                <input type="number" id="lanzamientos" value="10" min="1" class="tech-font">
+            </div>
+            <canvas id="impact-chart"></canvas>
+        </div>
+        <div class="panel" style="margin-top: 30px;">
+            <h2>Explora el Potencial de Talara</h2>
+            <p>Haz clic en los íconos para ver el potencial de generación de H2V.</p>
+            <div id="talara-map">
+                <img src="https://via.placeholder.com/500x300.png?text=Mapa+de+Talara" alt="Mapa de Talara">
+                <div class="hotspot" id="hotspot-sol" data-potential="Alto potencial solar para electrólisis.">☀️</div>
+                <div class="hotspot" id="hotspot-viento" data-potential="Fuertes vientos constantes, ideal para energía eólica.">💨</div>
+            </div>
+            <p id="potential-info" class="tech-font">Selecciona una zona...</p>
+        </div>
+        <div class="panel ods-container" style="margin-top: 30px;">
+             <h2>ODS Impactados</h2>
+             <img id="ods7" src="https://via.placeholder.com/80x80.png?text=ODS+7" alt="ODS 7" class="ods-icon">
+             <img id="ods9" src="https://via.placeholder.com/80x80.png?text=ODS+9" alt="ODS 9" class="ods-icon">
+             <img id="ods13" src="https://via.placeholder.com/80x80.png?text=ODS+13" alt="ODS 13" class="ods-icon">
+        </div>
+    </main>
+
+    <div id="badge-popup" class="badge-popup">
+        <div class="badge-popup-icon">🏆</div>
+        <div class="badge-popup-text">
+            <strong>¡INSIGNIA DESBLOQUEADA!</strong>
+            <p id="badge-name">Nombre de la Insignia</p>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/calculadora.js"></script>
+</body>
+</html>

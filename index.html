@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H2 Ignición Verde - Panel de Control</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">HUARMIS</a>
+        <nav>
+            <a href="laboratorio.html">LABORATORIO</a>
+            <a href="desafio.html">DESAFÍO</a>
+            <a href="calculadora.html">CALCULADORA</a>
+        </nav>
+        <div class="xp-bar-container">
+            <div class="xp-bar-progress"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>IMPULSANDO EL FUTURO CON <br><span class="highlight">H2 IGNICIÓN VERDE</span></h1>
+                <p>La aventura STEAM interactiva para diseñar el primer puerto aeroespacial sostenible de Talara.</p>
+                <a href="#" id="ignitionButton" class="cta-button">¡ENCENDER IGNICIÓN!</a>
+                <div class="counter-container">
+                    <p>CO₂ Ahorrado: <span id="co2-counter" class="tech-font">0</span> kg</p>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img id="rocket-image" src="https://via.placeholder.com/500x700.png?text=Cohete+Inicial" alt="Cohete en plataforma de lanzamiento">
+            </div>
+        </section>
+
+        <section class="missions-hub">
+            <h2>ELIGE TU MISIÓN</h2>
+            <div class="missions-grid">
+                <a href="laboratorio.html" class="mission-card">
+                    <div class="mission-hexagon">
+                        <div class="mission-icon">🧪</div>
+                    </div>
+                    <h3>Laboratorio Virtual</h3>
+                </a>
+                <a href="desafio.html" class="mission-card">
+                    <div class="mission-hexagon">
+                        <div class="mission-icon">⚙️</div>
+                    </div>
+                    <h3>Desafío Criogénico</h3>
+                </a>
+                <a href="calculadora.html" class="mission-card">
+                    <div class="mission-hexagon">
+                        <div class="mission-icon">📊</div>
+                    </div>
+                    <h3>Calculadora de Impacto</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pop-up de Insignia (reutilizable) -->
+    <div id="badge-popup" class="badge-popup">
+        <div class="badge-popup-icon">🏆</div>
+        <div class="badge-popup-text">
+            <strong>¡INSIGNIA DESBLOQUEADA!</strong>
+            <p id="badge-name">Nombre de la Insignia</p>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
